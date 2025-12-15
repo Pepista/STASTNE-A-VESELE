@@ -1,0 +1,14 @@
+Z:\VS)\MERRYXMAS\MERRYXMAS\bin\Debug\net8.0\MERRYXMAS.exe
+Z:\VS)\MERRYXMAS\MERRYXMAS\bin\Debug\net8.0\MERRYXMAS.deps.json
+Z:\VS)\MERRYXMAS\MERRYXMAS\bin\Debug\net8.0\MERRYXMAS.runtimeconfig.json
+Z:\VS)\MERRYXMAS\MERRYXMAS\bin\Debug\net8.0\MERRYXMAS.dll
+Z:\VS)\MERRYXMAS\MERRYXMAS\bin\Debug\net8.0\MERRYXMAS.pdb
+Z:\VS)\MERRYXMAS\MERRYXMAS\obj\Debug\net8.0\MERRYXMAS.GeneratedMSBuildEditorConfig.editorconfig
+Z:\VS)\MERRYXMAS\MERRYXMAS\obj\Debug\net8.0\MERRYXMAS.AssemblyInfoInputs.cache
+Z:\VS)\MERRYXMAS\MERRYXMAS\obj\Debug\net8.0\MERRYXMAS.AssemblyInfo.cs
+Z:\VS)\MERRYXMAS\MERRYXMAS\obj\Debug\net8.0\MERRYXMAS.csproj.CoreCompileInputs.cache
+Z:\VS)\MERRYXMAS\MERRYXMAS\obj\Debug\net8.0\MERRYXMAS.dll
+Z:\VS)\MERRYXMAS\MERRYXMAS\obj\Debug\net8.0\refint\MERRYXMAS.dll
+Z:\VS)\MERRYXMAS\MERRYXMAS\obj\Debug\net8.0\MERRYXMAS.pdb
+Z:\VS)\MERRYXMAS\MERRYXMAS\obj\Debug\net8.0\MERRYXMAS.genruntimeconfig.cache
+Z:\VS)\MERRYXMAS\MERRYXMAS\obj\Debug\net8.0\ref\MERRYXMAS.dll

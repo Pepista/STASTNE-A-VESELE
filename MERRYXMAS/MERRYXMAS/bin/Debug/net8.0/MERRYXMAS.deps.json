@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "MERRYXMAS/1.0.0": {
+        "runtime": {
+          "MERRYXMAS.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "MERRYXMAS/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
